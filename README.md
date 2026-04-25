@@ -2,11 +2,10 @@
 
 **`Desenvolvedor Backend`**
 
-Me chamo Leone, tenho 19 anos e estou finalizando Análise e Desenvolvimento de Sistemas.
-Sou focado em me tornar um desenvolvedor backend sólido, criando APIs, sistemas e soluções reais com foco em performance e organização.
+• Me chamo Leone, tenho 19 anos e estou finalizando Análise e Desenvolvimento de Sistemas.
+Estou aprofundando meus estudos em **JavaScript e Node.js**, além de ter conhecimentos intermediários em **Python**.
 
-Atualmente, estou aprofundando meus estudos em **JavaScript e Node.js**, além de ter conhecimentos intermediários em **Python**.
-Gosto de aprender construindo projetos práticos e evoluir constantemente como desenvolvedor.
+• Meu objetivo é entrar no mercado como desenvolvedor backend e me desenvolver continuamente, focando em evolução técnica, boas práticas e construção de sistemas.
 
 ---
 
