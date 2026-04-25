@@ -49,9 +49,3 @@ Gosto de aprender construindo projetos práticos e evoluir constantemente como d
 * Desenvolvimento de APIs REST
 * Node.js + Express (futuramente NestJS ou Fastify)
 * Banco de dados (SQL / NoSQL)
-
-### 📫 Contato
-
-* Email: https://linkedin.com/in/leone-gomes-batista-841975226
-
----
