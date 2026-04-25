@@ -8,8 +8,6 @@ Sou focado em me tornar um desenvolvedor backend sólido, criando APIs, sistemas
 Atualmente, estou aprofundando meus estudos em **JavaScript e Node.js**, além de ter conhecimentos intermediários em **Python**.
 Gosto de aprender construindo projetos práticos e evoluir constantemente como desenvolvedor.
 
-🚀 Meu objetivo é entrar no mercado como backend e crescer criando sistemas cada vez mais completos e eficientes.
-
 ---
 
 ### 🧠 Tecnologias
