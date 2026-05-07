@@ -49,3 +49,4 @@ Estou aprofundando meus estudos em **JavaScript e Node.js**, além de ter conhec
 * Desenvolvimento de APIs REST
 * Node.js + Express (futuramente NestJS ou Fastify)
 * Banco de dados (SQL / NoSQL)
+* Typescript
